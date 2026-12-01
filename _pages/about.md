@@ -31,6 +31,7 @@ I welcome academic collaborations and discussions on related research topics!
 </p>
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Our paper CodeSpec: Dual Executable Specifications for Agentic Long-Horizon Feature Development has been accepted by AAAI’27. 
 - *2026.07*: &nbsp;🎉🎉 I join the Program Commitee of AAAI 2027!
 - *2026.07*: &nbsp;🎉🎉 I have successfully passed my PhD proposal defense and literature review defense!
 - *2026.04*: &nbsp;🎉🎉 Our paper CodeMEM: AST-Guided Adaptive Memory for Repository-Level Iterative Code Generation has been accepted by ACL’26. 
@@ -54,17 +55,17 @@ I welcome academic collaborations and discussions on related research topics!
     <br><strong>Wang P</strong>, Zhang L, Liu F, Tao C, Zhu Y.
     <br><em>In Findings of the 64th Annual Meeting of the Association for Computational Linguistics (<span style="color:red; font-weight:bold;">ACL’26,Findings</span>)</em>.
   </li>
-</ul>
-
-<h3>Preprints</h3>
-<ul>
   <li>
     <a href="http://arxiv.org/abs/2607.26777">
     <strong>CodeSpec: Dual Executable Specifications for Agentic Long-Horizon Feature Development.</strong>
     </a>
     <br><strong>Wang P</strong>, Zhang L, Liu F, Li T, Zhu Y.
-    <br><em>arXiv preprint arXiv:2607.26777</em>
+    <br><em>In Proceedings of the 41st AAAI Conference on Artificial Intelligence (<span style="color:red; font-weight:bold;">AAAI’27,CCF-A</span>)</em>.
   </li>
+</ul>
+
+<h3>Preprints</h3>
+<ul>
   <li>
     <a href="http://arxiv.org/abs/2607.26805">
     <strong>MRCoder: An Efficient Context Selecting Approach for Repository-Level Code Generation.</strong>
