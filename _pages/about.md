@@ -88,7 +88,7 @@ I welcome academic collaborations and discussions on related research topics!
 
 
 # 🎖 Honors and Awards
-
+- *2026.10* Beihang University Academic Scholarship.
 - *2025.10* Beihang University Academic Scholarship.
 - *2020.10* Hefei University of Technology Academic Scholarship. 
 
