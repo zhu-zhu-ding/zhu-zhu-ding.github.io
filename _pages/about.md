@@ -19,7 +19,7 @@ redirect_from:
 
 # 👋 About me
 
-- Hi, I'm Peidng. A 2nd PhD student at Beihang University, supervised by [Dr. Fang Liu](https://scholar.google.com/citations?hl=zh-CN&user=iqtKptAAAAAJ) and [Dr. Li Zhang](https://scholar.google.com/citations?hl=zh-CN&user=WQuLq0MAAAAJ).
+- Hi, I'm Peidng. A 3rd PhD student at Beihang University, supervised by [Dr. Fang Liu](https://scholar.google.com/citations?hl=zh-CN&user=iqtKptAAAAAJ) and [Dr. Li Zhang](https://scholar.google.com/citations?hl=zh-CN&user=WQuLq0MAAAAJ).
 - My research interests include efficient code generation and AI for SE.
 
 <p>
