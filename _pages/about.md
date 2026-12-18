@@ -53,7 +53,7 @@ I welcome academic collaborations and discussions on related research topics!
     <strong>CodeMEM: AST-Guided Adaptive Memory for Repository-Level Iterative Code Generation.</strong>
     </a>
     <br><strong>Wang P</strong>, Zhang L, Liu F, Tao C, Zhu Y.
-    <br><em>In Findings of the 64th Annual Meeting of the Association for Computational Linguistics (<span style="color:red; font-weight:bold;">ACL’26,Findings</span>)</em>.
+    <br><em>In Findings of the 64th Annual Meeting of the Association for Computational Linguistics (<span style="color:red; font-weight:bold;">ACL’26,CCF-A</span>)</em>.
   </li>
   <li>
     <a href="http://arxiv.org/abs/2607.26777">
