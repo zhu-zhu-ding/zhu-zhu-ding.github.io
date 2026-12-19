@@ -31,11 +31,12 @@ I welcome academic collaborations and discussions on related research topics!
 </p>
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 Our paper CodeSpec: Dual Executable Specifications for Agentic Long-Horizon Feature Development has been accepted by AAAI’27. 
+- *2026.12*: &nbsp;🎉🎉 Our paper <strong>ContraFix: Skill-Enhanced Contrastive Runtime Analysis for Vulnerability Repair</strong> has been accepted by ICSE’27. 
+- *2026.12*: &nbsp;🎉🎉 Our paper <strong>CodeSpec: Dual Executable Specifications for Agentic Long-Horizon Feature Development</strong> has been accepted by AAAI’27. 
 - *2026.07*: &nbsp;🎉🎉 I join the Program Commitee of AAAI 2027!
 - *2026.07*: &nbsp;🎉🎉 I have successfully passed my PhD proposal defense and literature review defense!
-- *2026.04*: &nbsp;🎉🎉 Our paper CodeMEM: AST-Guided Adaptive Memory for Repository-Level Iterative Code Generation has been accepted by ACL’26. 
-- *2025.08*: &nbsp;🎉🎉 Our paper EfficientEdit: Accelerating Code Editing via Edit-Oriented Speculative Decoding has been accepted by ASE’25. 
+- *2026.04*: &nbsp;🎉🎉 Our paper <strong>CodeMEM: AST-Guided Adaptive Memory for Repository-Level Iterative Code Generation</strong> has been accepted by ACL’26. 
+- *2025.08*: &nbsp;🎉🎉 Our paper <strong>EfficientEdit: Accelerating Code Editing via Edit-Oriented Speculative Decoding</strong> has been accepted by ASE’25. 
 
 # 📝 Publications 
 
@@ -61,6 +62,13 @@ I welcome academic collaborations and discussions on related research topics!
     </a>
     <br><strong>Wang P</strong>, Zhang L, Liu F, Li T, Zhu Y.
     <br><em>In Proceedings of the 41st AAAI Conference on Artificial Intelligence (<span style="color:red; font-weight:bold;">AAAI’27,CCF-A</span>)</em>.
+  </li>
+  <li>
+    <a href="http://arxiv.org/abs/2605.17450">
+    <strong>ContraFix: Skill-Enhanced Contrastive Runtime Analysis for Vulnerability Repair.</strong>
+    </a>
+    <br>Liu S, Liu F, <strong>Wang P</strong>, etc.
+    <br><em>In Proceedings of the 49th IEEE/ACM International Conference on Software Engineering (<span style="color:red; font-weight:bold;">ICSE’27,CCF-A</span>)</em>.
   </li>
 </ul>
 
